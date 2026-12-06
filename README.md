@@ -64,7 +64,7 @@ La app no pide permiso de internet.
 - Las ventanas libres dependen del fabricante. En algunos equipos hay que activarlas en las opciones de desarrollador, y en otros no están disponibles.
 - Para abrir en ventana se usa una clave interna de Android (`android.activity.windowingMode`) que podría dejar de funcionar en versiones futuras.
 - Los botones y la barra de cada ventana los dibuja el sistema; la app no puede cambiarlos.
-- Algunos widgets del fabricante pueden no funcionar fuera de su launcher.
+- Se implementó compatibilidad con widgets pero estos pueden no funcionar del todo bien.
 
 ## Compilar
 
