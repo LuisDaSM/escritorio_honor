@@ -1,0 +1,8 @@
+# Resultados de compilación
+build/
+*.apk
+*.idsig
+
+# Claves de firma: nunca se suben
+*.jks
+*.keystore

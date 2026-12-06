@@ -59,7 +59,7 @@ La app no pide permiso de internet.
 
 ## Compatibilidad y límites
 
-- Requiere Android 8.0 o superior.
+- Requiere Android 8.0 o superior. Probado también en un Samsung Galaxy A56.
 - Desarrollado para una Honor Pad 10 (MagicOS 10, Android 16). No lo he probado en otros equipos.
 - Las ventanas libres dependen del fabricante. En algunos equipos hay que activarlas en las opciones de desarrollador, y en otros no están disponibles.
 - Para abrir en ventana se usa una clave interna de Android (`android.activity.windowingMode`) que podría dejar de funcionar en versiones futuras.
